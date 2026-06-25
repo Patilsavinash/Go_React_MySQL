@@ -1,0 +1,17 @@
+version: 1
+configuration:
+  has_webserver: true
+  scoring:
+    command: npm test
+    files:
+      - frontend/junit.xml
+  readonly_paths:
+    - frontend/src/App.test.js
+    - backend/main_test.go
+  ide_config:
+    default_open_files:
+      - frontend/src/App.js
+    project_menu:
+      run: npm start
+      install: bash setup.sh
+      test: npm test
